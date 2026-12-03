@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moaaz Yasser — AI Engineer | LLM Agents, Production RAG &amp; Deep Learning</title>
+  <meta name="description" content="Portfolio of Moaaz Yasser — AI Engineer specializing in multi-agent LLM workflows, production bilingual RAG, deterministic guardrails, and edge-deployed deep learning systems. IEEE Xplore published author." />
+  <meta property="og:title" content="Moaaz Yasser — AI Engineer" />
+  <meta property="og:description" content="AI Engineer | LLM Agents, Production RAG & Deep Learning Systems • IEEE Xplore Published Author" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://moaaz9222.github.io" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="glow glow-cyan"></div>
+    <div class="glow glow-indigo"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span class="brand-text">moaaz<span class="accent">.ai</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#research">Research</a>
+        <a href="#systems">Systems</a>
+        <a href="#experience">Experience</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="Moaaz_Yasser_CV.pdf" download="Moaaz_Yasser_CV.pdf" class="btn btn-sm btn-primary">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download CV
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#research">Research Spotlight</a>
+      <a href="#systems">Featured Systems</a>
+      <a href="#experience">Experience &amp; Honors</a>
+      <a href="#stack">Technical Stack</a>
+      <a href="#contact">Contact</a>
+      <a href="Moaaz_Yasser_CV.pdf" download="Moaaz_Yasser_CV.pdf" class="mobile-cv-link">Download CV (PDF)</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container">
+        <div class="availability-pill">
+          <span class="pulse-dot"></span>
+          <span>Available for AI Engineering Roles &bull; Cairo, Egypt / Remote</span>
+        </div>
+
+        <h1 class="hero-title">Moaaz Yasser</h1>
+        <p class="hero-subtitle">AI Engineer <span class="sep">|</span> LLM Agents, Production RAG &amp; Deep Learning</p>
+
+        <p class="hero-summary">
+          I architect production LLM systems, multi-agent orchestrators with deterministic schema guardrails, bilingual RAG pipelines, and edge-optimized deep learning models. AI Engineering Intern at <strong>EVA Group</strong> and co-author of an <strong>IEEE Xplore&ndash;published</strong> clinical imaging system achieving sub-3-second ONNX CPU inference.
+        </p>
+
+        <div class="hero-cta">
+          <a href="Moaaz_Yasser_CV.pdf" download="Moaaz_Yasser_CV.pdf" class="btn btn-primary">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download CV
+          </a>
+          <a href="https://github.com/moaaz9222" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub Profile
+          </a>
+          <a href="https://ieeexplore.ieee.org/document/11765333" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+            IEEE Xplore Paper
+          </a>
+          <a href="https://www.linkedin.com/in/moaaz-yasser-9671a82a5/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            LinkedIn
+          </a>
+        </div>
+
+        <div class="kpi-strip">
+          <div class="kpi-card">
+            <span class="kpi-value">0.946</span>
+            <span class="kpi-label">Triage AUC &bull; IEEE Xplore</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-value">81.10%</span>
+            <span class="kpi-label">4-Class EEG Balanced Acc.</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-value">&lt;3s</span>
+            <span class="kpi-label">INT8 ONNX CPU Inference</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-value">9+</span>
+            <span class="kpi-label">Production AI Systems</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- IEEE XPLORE RESEARCH SPOTLIGHT -->
+    <section id="research" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Peer-Reviewed Research</span>
+          <h2>IEEE Xplore Research Spotlight</h2>
+        </div>
+
+        <article class="spotlight-card">
+          <div class="spotlight-top">
+            <div class="spotlight-badges">
+              <span class="badge badge-cyan">IEEE Xplore Published</span>
+              <span class="badge badge-slate">ITC-Egypt 2026</span>
+              <span class="badge badge-emerald">Edge Clinical AI</span>
+            </div>
+            <div class="spotlight-links">
+              <a href="https://ieeexplore.ieee.org/document/11765333" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Read IEEE Paper &nearr;</a>
+              <a href="https://github.com/moaaz9222/Basera" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">View Basera Repo &nearr;</a>
+            </div>
+          </div>
+
+          <h3 class="spotlight-title">Basera: Structure-Aware Hybrid Explainable Retinal Disease Screening for Resource-Limited Settings</h3>
+          <p class="spotlight-authors">
+            Amal Eldesoky, <strong>Moaaz Yasser</strong>, Paula Samy Oza, Ahmed Mahmoud, Omar Mekki, Manar Fathy Al-Sayed
+          </p>
+
+          <div class="spotlight-metrics">
+            <div class="metric-box">
+              <span class="metric-num">0.946</span>
+              <span class="metric-title">Triage AUC</span>
+              <span class="metric-sub">Across 3,200 fundus images</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-num">0.986</span>
+              <span class="metric-title">Asteroid Hyalosis AUC</span>
+              <span class="metric-sub">Max-override fusion (up from 0.773)</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-num">&lt;3s</span>
+              <span class="metric-title">INT8 ONNX CPU</span>
+              <span class="metric-sub">Low-resource edge inference</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-num">45 MB</span>
+              <span class="metric-title">Quantized Footprint</span>
+              <span class="metric-sub">46 retinal pathologies covered</span>
+            </div>
+          </div>
+
+          <div class="spotlight-details">
+            <div class="detail-item">
+              <h4>4-Tier Hybrid Ensemble</h4>
+              <p>Combined EfficientNet, DenseNet, and MobileNet backbones with Binary Focal Loss across 46 retinal pathologies, lifting mean multi-label AUC from <code>0.689</code> to <code>0.744</code>.</p>
+            </div>
+            <div class="detail-item">
+              <h4>Clinical Explainability &amp; Quantization</h4>
+              <p>Integrated Grad-CAM visual attribution and Frangi vessel segmentation filters alongside INT8 ONNX Runtime quantization for reliable offline clinical triage.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FEATURED SYSTEMS GRID -->
+    <section id="systems" class="section">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <span class="eyebrow">Engineering Portfolio</span>
+            <h2>Featured Systems</h2>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All <span class="count">9</span></button>
+            <button class="filter-btn" data-filter="llm" role="tab" aria-selected="false">LLM Agents &amp; RAG <span class="count">6</span></button>
+            <button class="filter-btn" data-filter="medical" role="tab" aria-selected="false">Medical &amp; Scientific AI <span class="count">4</span></button>
+            <button class="filter-btn" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack Systems <span class="count">6</span></button>
+          </div>
+        </div>
+
+        <div class="systems-grid" id="systemsGrid">
+          <!-- 1. Basera -->
+          <article class="project-card" data-categories="medical">
+            <div class="card-top">
+              <span class="card-domain">Clinical Deep Learning</span>
+              <span class="card-badge-highlight">IEEE Xplore</span>
+            </div>
+            <h3 class="card-title">Basera</h3>
+            <p class="card-desc">Structure-aware 4-tier retinal disease screening ensemble covering 46 pathologies with 0.946 triage AUC, Grad-CAM + Frangi explainability, and 45 MB INT8 ONNX inference under 3 seconds on CPU.</p>
+            <div class="tag-list">
+              <span class="tag">PyTorch / Keras</span>
+              <span class="tag">ONNX INT8</span>
+              <span class="tag">Grad-CAM</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">Docker</span>
+            </div>
+            <div class="card-footer">
+              <a href="https://github.com/moaaz9222/Basera" target="_blank" rel="noopener noreferrer" class="card-link">GitHub Repo &rarr;</a>
+              <a href="https://ieeexplore.ieee.org/document/11765333" target="_blank" rel="noopener noreferrer" class="card-link card-link-muted">IEEE Paper &nearr;</a>
+            </div>
+          </article>
+
+          <!-- 2. CareAuth AI -->
+          <article class="project-card" data-categories="llm medical fullstack">
+            <div class="card-top">
+              <span class="card-domain">Multi-Agent Healthcare</span>
+              <span class="card-badge-highlight">Fail-Closed</span>
+            </div>
+            <h3 class="card-title">CareAuth AI</h3>
+            <p class="card-desc">Parallel Coverage &amp; Documentation multi-agent prior-authorization engine verifying clinical orders (e.g., Brain MRI CPT 70553) against payer policies with citations and synchronized Python/TS contracts.</p>
+            <div class="tag-list">
+              <span class="tag">FastAPI</span>
+              <span class="tag">Next.js 15</span>
+              <span class="tag">Multi-Agent</span>
+              <span class="tag">Pydantic</span>
+              <span class="tag">Pytest</span>
+            </div>
+            <div class="card-footer">
+              <a href="https://github.com/moaaz9222/CareAuth-AI" target="_blank" rel="noopener noreferrer" class="card-link">GitHub Repo &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 3. NeuroRun -->
+          <article class="project-card" data-categories="medical fullstack">
+            <div class="card-top">
+              <span class="card-domain">BCI &amp; Signal AI</span>
+              <span class="card-badge-highlight">81.10% Acc</span>
+            </div>
+            <h3 class="card-title">NeuroRun</h3>
+            <p class="card-desc">End-to-end EEG motor-imagery pipeline combining Wavelet filter banks and spatial CNNs across 2,592 BNCI2014-001 trials with strict Session-T/E isolation, 10-module pytest suite, and 60 FPS Signal Studio.</p>
+            <div class="tag-list">
+              <span class="tag">PyTorch</span>
+              <span class="tag">Wavelets</span>
+              <span class="tag">ATCNet</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">Pytest</span>
+            </div>
+            <div class="card-footer">
+              <a href="https://github.com/moaaz9222/NeuroRun" target="_blank" rel="noopener noreferrer" class="card-link">GitHub Repo &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 4. Cwise -->
+          <article class="project-card" data-categories="llm fullstack">
+            <div class="card-top">
+              <span class="card-domain">Semantic Matching Platform</span>
+              <span class="card-badge-highlight">pgvector</span>
+            </div>
+            <h3 class="card-title">Cwise</h3>
+            <p class="card-desc">Containerized AI career platform uniting multi-board job scraping, deduplication, dense vector CV-to-job matching, LLM critique, skill-gap analysis, and interactive mock interviews.</p>
+            <div class="tag-list">
+              <span class="tag">FastAPI</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">pgvector</span>
+              <span class="tag">Next.js</span>
+              <span class="tag">Nginx</span>
+            </div>
+            <div class="card-footer">
+              <a href="https://github.com/moaaz9222/Cwise" target="_blank" rel="noopener noreferrer" class="card-link">GitHub Repo &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 5. PharmaFlow -->
+          <article class="project-card" data-categories="llm fullstack">
+            <div class="card-top">
+              <span class="card-domain">Supply Chain Agents</span>
+              <span class="card-badge-highlight">FAISS RAG</span>
+            </div>
+            <h3 class="card-title">PharmaFlow</h3>
+            <p class="card-desc">Deterministic 4-agent orchestrator (Ops, Risk, Audit, Report) with per-step latency tracking, isolating quantitative inventory math from LLM outputs alongside PubMed/FAISS retrieval.</p>
+            <div class="tag-list">
+              <span class="tag">LangChain</span>
+              <span class="tag">FAISS</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">Docker Compose</span>
+              <span class="tag">Python</span>
+            </div>
+            <div class="card-footer">
+              <a href="https://github.com/moaaz9222/PharmaFlow" target="_blank" rel="noopener noreferrer" class="card-link">GitHub Repo &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 6. Qanun AI -->
+          <article class="project-card" data-categories="llm fullstack">
+            <div class="card-top">
+              <span class="card-domain">Bilingual Legal RAG</span>
+              <span class="card-badge-highlight">Arabic / EN</span>
+            </div>
+            <h3 class="card-title">Qanun AI</h3>
+            <p class="card-desc">Bilingual Egyptian legal RAG assistant featuring Arabic-aware article chunking and multi-collection ChromaDB retrieval across Penal and Labor laws with Gemini embeddings, Groq LLaMA 3.3, and SSE streaming.</p>
+            <div class="tag-list">
+              <span class="tag">ChromaDB</span>
+              <span class="tag">Groq LLaMA 3.3</span>
+              <span class="tag">Gemini</span>
+              <span class="tag">FastAPI SSE</span>
+            </div>
+            <div class="card-footer">
+              <a href="https://github.com/moaaz9222/Qanun-AI" target="_blank" rel="noopener noreferrer" class="card-link">GitHub Repo &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 7. CivicEase AI -->
+          <article class="project-card" data-categories="llm">
+            <div class="card-top">
+              <span class="card-domain">Agentic RAG</span>
+              <span class="card-badge-highlight">50-State KB</span>
+            </div>
+            <h3 class="card-title">CivicEase AI</h3>
+            <p class="card-desc">Three-agent intake, policy, and action workflow navigating a 50-state public benefits knowledge base with strict Pydantic schemas, deterministic consistency guardrails, and incremental vector sync.</p>
+            <div class="tag-list">
+              <span class="tag">Multi-Agent</span>
+              <span class="tag">RAG</span>
+              <span class="tag">Pydantic</span>
+              <span class="tag">Python</span>
+            </div>
+            <div class="card-footer">
+              <a href="https://github.com/moaaz9222/CivicEase-AI" target="_blank" rel="noopener noreferrer" class="card-link">GitHub Repo &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 8. Zhoor -->
+          <article class="project-card" data-categories="llm fullstack">
+            <div class="card-top">
+              <span class="card-domain">Geospatial AI Planner</span>
+              <span class="card-badge-highlight">LangGraph</span>
+            </div>
+            <h3 class="card-title">Zhoor</h3>
+            <p class="card-desc">Autonomous urban microclimate planner built for FortyGuard Hackathon 2026, turning climate briefs into parcel-level cooling and pre-dawn irrigation plans under $10K&ndash;$2M municipal budgets.</p>
+            <div class="tag-list">
+              <span class="tag">LangGraph</span>
+              <span class="tag">Gemini</span>
+              <span class="tag">PostGIS</span>
+              <span class="tag">Celery</span>
+              <span class="tag">Next.js</span>
+            </div>
+            <div class="card-footer">
+              <a href="https://github.com/moaaz9222/Zhoor" target="_blank" rel="noopener noreferrer" class="card-link">GitHub Repo &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 9. Gait Analysis -->
+          <article class="project-card" data-categories="medical">
+            <div class="card-top">
+              <span class="card-domain">Computer Vision &amp; Kinematics</span>
+              <span class="card-badge-highlight">Biomechanics</span>
+            </div>
+            <h3 class="card-title">Gait Analysis</h3>
+            <p class="card-desc">Markerless biomechanical pose and gait kinematics pipeline extracting stride metrics, joint angles, and temporal symmetry from video using MediaPipe, OpenCV, and SciPy signal filtering.</p>
+            <div class="tag-list">
+              <span class="tag">MediaPipe</span>
+              <span class="tag">OpenCV</span>
+              <span class="tag">SciPy</span>
+              <span class="tag">PyTorch</span>
+              <span class="tag">Matplotlib</span>
+            </div>
+            <div class="card-footer">
+              <a href="https://github.com/moaaz9222/Gait-Analysis" target="_blank" rel="noopener noreferrer" class="card-link">GitHub Repo &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & HONORS -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Track Record</span>
+          <h2>Experience &amp; Honors</h2>
+        </div>
+
+        <div class="exp-honors-grid">
+          <div class="panel">
+            <h3 class="panel-title">Experience &amp; Leadership</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="tl-header">
+                  <div>
+                    <h4>AI Engineering Intern</h4>
+                    <span class="tl-org">EVA Group</span>
+                  </div>
+                  <span class="tl-date">Jun 2026 &ndash; Sep 2026</span>
+                </div>
+                <ul class="tl-list">
+                  <li><strong>Retail Audit Analyzer:</strong> Engineered a sales analytics engine generating HTML/CSV growth reports via FastAPI, Streamlit, Pandas, and Claude API with rule-based fallback and Docker packaging.</li>
+                  <li><strong>Consumer Research Insights:</strong> Designed an NLP pipeline over 10,000+ feedback comments using LLM extraction, embeddings, and BERTopic/HDBSCAN clustering to surface recurring operational issues.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-item">
+                <div class="tl-header">
+                  <div>
+                    <h4>Head of AI (Volunteer)</h4>
+                    <span class="tl-org">Atom Team</span>
+                  </div>
+                  <span class="tl-date">2025 &ndash; 2026</span>
+                </div>
+                <ul class="tl-list">
+                  <li>Directed technical architecture across ML, deep learning, and computer vision projects from research to deployment; mentored engineers and managed delivery workflows.</li>
+                </ul>
+              </div>
+
+              <div class="timeline-item">
+                <div class="tl-header">
+                  <div>
+                    <h4>B.Sc. Biomedical Engineering</h4>
+                    <span class="tl-org">Higher Technological Institute, Egypt</span>
+                  </div>
+                  <span class="tl-date">Expected 2027</span>
+                </div>
+                <ul class="tl-list">
+                  <li>Applied fellowships: <strong>Orange Digital Center</strong> AI Agent Developer (92%), <strong>NTI</strong> Advanced AI Training, and <strong>DEPI</strong> Generative AI &amp; Data Science (Rounds 2 &amp; 4).</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3 class="panel-title">Honors &amp; Recognition</h3>
+            <div class="honors-stack">
+              <div class="honor-card">
+                <div class="honor-rank honor-gold">Global Finalist</div>
+                <div class="honor-body">
+                  <h4>USAII Global AI Awards 2026</h4>
+                  <p>Selected among global finalists for applied artificial intelligence engineering and research impact.</p>
+                </div>
+              </div>
+
+              <div class="honor-card">
+                <div class="honor-rank honor-cyan">1st Place</div>
+                <div class="honor-body">
+                  <h4>El Abakera Competition (East Cairo)</h4>
+                  <p>Awarded Best Integrated Software Project for end-to-end engineering architecture and live system execution.</p>
+                </div>
+              </div>
+
+              <div class="honor-card">
+                <div class="honor-rank honor-indigo">3rd Place</div>
+                <div class="honor-body">
+                  <h4>Menouf University Hackathon</h4>
+                  <p>Podium finish delivering a rapid-prototyped AI solution under competitive hackathon constraints.</p>
+                </div>
+              </div>
+
+              <div class="honor-card">
+                <div class="honor-rank honor-emerald">Published</div>
+                <div class="honor-body">
+                  <h4>IEEE Xplore &mdash; ITC-Egypt 2026</h4>
+                  <p>Peer-reviewed publication for <em>Basera</em> hybrid explainable retinal disease screening on edge CPUs.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL STACK -->
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Capabilities</span>
+          <h2>Technical Stack</h2>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-card">
+            <h3>LLMs, Agents &amp; RAG</h3>
+            <div class="tag-list">
+              <span class="tag">LangChain</span>
+              <span class="tag">LangGraph</span>
+              <span class="tag">Multi-Agent Systems</span>
+              <span class="tag">Claude &amp; Gemini APIs</span>
+              <span class="tag">Groq LLaMA 3.3</span>
+              <span class="tag">Pydantic Guardrails</span>
+              <span class="tag">BERTopic &amp; HDBSCAN</span>
+            </div>
+          </div>
+
+          <div class="stack-card">
+            <h3>Deep Learning &amp; Vision</h3>
+            <div class="tag-list">
+              <span class="tag">PyTorch</span>
+              <span class="tag">TensorFlow / Keras</span>
+              <span class="tag">ONNX Runtime (INT8)</span>
+              <span class="tag">Hugging Face</span>
+              <span class="tag">OpenCV &amp; YOLO</span>
+              <span class="tag">MediaPipe</span>
+              <span class="tag">Grad-CAM</span>
+            </div>
+          </div>
+
+          <div class="stack-card">
+            <h3>Backend, APIs &amp; Infra</h3>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">TypeScript / Next.js</span>
+              <span class="tag">FastAPI &amp; SSE</span>
+              <span class="tag">Docker &amp; Compose</span>
+              <span class="tag">Nginx</span>
+              <span class="tag">Celery</span>
+              <span class="tag">Pytest &amp; GitHub Actions</span>
+            </div>
+          </div>
+
+          <div class="stack-card">
+            <h3>Databases &amp; Vector Search</h3>
+            <div class="tag-list">
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">pgvector</span>
+              <span class="tag">PostGIS</span>
+              <span class="tag">FAISS</span>
+              <span class="tag">ChromaDB</span>
+              <span class="tag">Alembic</span>
+              <span class="tag">SQLite</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT FOOTER -->
+    <footer id="contact" class="footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <h3>Let&rsquo;s build reliable AI systems.</h3>
+          <p>Cairo, Egypt &bull; +20 121 125 9536 &bull; <a href="mailto:moaazyasser60@gmail.com">moaazyasser60@gmail.com</a></p>
+        </div>
+        <div class="footer-links">
+          <a href="Moaaz_Yasser_CV.pdf" download="Moaaz_Yasser_CV.pdf" class="btn btn-sm btn-primary">Download CV</a>
+          <a href="https://github.com/moaaz9222" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">GitHub</a>
+          <a href="https://www.linkedin.com/in/moaaz-yasser-9671a82a5/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">LinkedIn</a>
+          <a href="https://ieeexplore.ieee.org/document/11765333" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">IEEE Xplore</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>&copy; 2026 Moaaz Yasser. Hosted on GitHub Pages.</span>
+        <span class="mono">https://moaaz9222.github.io</span>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
