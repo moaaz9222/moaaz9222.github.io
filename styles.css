@@ -254,7 +254,52 @@ code, .mono {
 
 /* Hero Section */
 .hero {
-  padding: 60px 0 42px;
+  padding: 56px 0 42px;
+}
+
+.hero-layout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 44px;
+}
+
+.hero-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.hero-portrait-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.hero-portrait-ring {
+  width: 214px;
+  height: 214px;
+  border-radius: 50%;
+  padding: 4px;
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.85), rgba(129, 140, 248, 0.7));
+  box-shadow: 0 0 42px rgba(56, 189, 248, 0.22), 0 14px 36px rgba(0, 0, 0, 0.45);
+}
+
+.hero-portrait {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+  background: var(--bg-elevated);
+}
+
+.hero-portrait-caption {
+  font-size: 0.74rem;
+  color: var(--text-dim);
+  letter-spacing: 0.03em;
 }
 
 .availability-pill {
@@ -929,6 +974,18 @@ code, .mono {
   }
   .hero {
     padding: 42px 0 28px;
+  }
+  .hero-layout {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 24px;
+  }
+  .hero-cta {
+    justify-content: center;
+  }
+  .hero-portrait-ring {
+    width: 164px;
+    height: 164px;
   }
   .spotlight-card {
     padding: 20px;
